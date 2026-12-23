@@ -1,7 +1,7 @@
 # Laporan: Aplikasi Klien AI Multi-Model
 
-**Nama:** Jaffna Naufal Safaraz
-**NPM:** 41155050240003 
+**Nama:** Jaffna Naufal Safaraz  
+**NPM:** 41155050240003
 
 ## 1. Deskripsi
 
@@ -61,13 +61,13 @@ Scan QR code memakai Expo Go.
 ## 6. Bukti Screenshot
 
 ### 6.1 Server Expo berjalan (QR code di Command Prompt)
-![Server Expo](screenshots/1-terminal.jpeg)
+<img src="screenshots/1-terminal.jpeg" alt="Server Expo" width="500">
 
 ### 6.2 Halaman pengaturan API Key
-![API Keys](screenshots/2-apikeys.jpeg)
+<img src="screenshots/2-apikeys.jpeg" alt="API Keys" width="250">
 
 ### 6.3 AI berhasil menjawab
-![Jawaban AI](screenshots/3-jawaban.jpeg)
+<img src="screenshots/3-jawaban.jpeg" alt="Jawaban AI" width="250">
 
 ## 7. Kesimpulan
 
