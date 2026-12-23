@@ -61,13 +61,13 @@ Scan QR code memakai Expo Go.
 ## 6. Bukti Screenshot
 
 ### 6.1 Server Expo berjalan (QR code di Command Prompt)
-![Server Expo](screenshots/1-terminal.png)
+![Server Expo](screenshots/1-terminal.jpeg)
 
 ### 6.2 Halaman pengaturan API Key
-![API Keys](screenshots/2-apikeys.png)
+![API Keys](screenshots/2-apikeys.jpeg)
 
 ### 6.3 AI berhasil menjawab
-![Jawaban AI](screenshots/3-jawaban.png)
+![Jawaban AI](screenshots/3-jawaban.jpeg)
 
 ## 7. Kesimpulan
 
